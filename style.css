@@ -1,0 +1,57 @@
+body {
+    font-family: sans-serif;
+}
+header{
+border: solid 5px navy;
+border-radius: 10px;
+padding:5px;
+}
+header a{
+    text-decoration: none;
+    border-radius: 10px;
+    background-color: navy;
+    color:white;
+    padding:3px;
+}
+h1{
+    font-family: cursive;
+}
+footer{
+    background-color: pink;
+    padding: 5px;
+}
+footer p{
+    background-color: white;
+}
+nav a{
+    border-radius: 10px;
+    padding: 3px;
+    text-decoration: none;
+    background-color: navy;
+    margin:3px;
+    color:white;
+}
+nav{
+    margin:10px;
+}
+.iamsleeping{
+    padding: 3px;
+    text-decoration: none;
+    border: solid 3px navy;
+    background-color: white;
+    color:navy;
+    border-radius: 10px;
+}
+.iamhungry{
+border: solid 3px navy;
+background-color: white;
+border-radius: 10px;
+padding: 4px;
+}
+h2{
+    color:blue;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+p{
+    font-size: 20px;
+}
